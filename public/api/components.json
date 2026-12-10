@@ -3,8 +3,8 @@
   "license": "Free & Open Source",
   "repository": "https://github.com/lakshaydabasdabas-dot/Awwwards-Component-Lab",
   "support": "https://buymeacoffee.com/lakshay2078",
-  "count": 391,
-  "accepted_90plus": 109,
+  "count": 393,
+  "accepted_90plus": 111,
   "endpoints": {
     "llms_txt": "/llms.txt",
     "catalog": "/api/components.json",
@@ -8394,6 +8394,54 @@
       ],
       "description": "Restored from 06:55 workspace (14-spatial-3d/Comp216AsymmetricComposition.tsx). Pending visual QA & improvements.",
       "endpoint": "/api/r/COMP-391.json"
+    },
+    {
+      "id": "COMP-392",
+      "name": "StackedArchiveDeckScroll",
+      "category": "04-cards",
+      "visual_style": "Swiss Editorial Warm Stone #F6F3EC / Obsidian #141413 / Vermilion #E04826",
+      "interaction_modes": [
+        "scroll"
+      ],
+      "total_score": 95.0,
+      "status": "production-ready",
+      "has_3d": false,
+      "three_d_slots": 0,
+      "card_slots": 2,
+      "customization_slots": 2,
+      "dependencies": [
+        "lucide-react"
+      ],
+      "helper_files": [
+        "lib/interaction/modeContext.ts",
+        "registry/schema.ts"
+      ],
+      "description": "Depth-peeling editorial card stack where scrolling peels foreground cards upward while lifting stacked exhibition plates below.",
+      "endpoint": "/api/r/COMP-392.json"
+    },
+    {
+      "id": "COMP-393",
+      "name": "OrbitalFanCardsScroll",
+      "category": "04-cards",
+      "visual_style": "Midnight Slate #0B1220 / Champagne #F5D08A / Glacial Cyan #38BDF8",
+      "interaction_modes": [
+        "scroll"
+      ],
+      "total_score": 94.0,
+      "status": "production-ready",
+      "has_3d": false,
+      "three_d_slots": 0,
+      "card_slots": 2,
+      "customization_slots": 2,
+      "dependencies": [
+        "lucide-react"
+      ],
+      "helper_files": [
+        "lib/interaction/modeContext.ts",
+        "registry/schema.ts"
+      ],
+      "description": "Vertical-to-orbital fan carousel sweeping studio cards across a concave 3D arc spotlighting each active card on scroll.",
+      "endpoint": "/api/r/COMP-393.json"
     }
   ]
 }

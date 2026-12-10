@@ -1,8 +1,8 @@
 import type { ComponentEntry, ComponentScoreBreakdown, InteractionMode } from '../registry/schema';
 
 export const INTERACTION_CATEGORIES: Record<InteractionMode, string> = {
-  cursor: 'Cursor Movement',
   scroll: 'Scroll',
+  cursor: 'Cursor Movement',
 };
 
 export interface ShowcaseFilters {

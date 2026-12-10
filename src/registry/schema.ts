@@ -35,4 +35,5 @@ export interface ComponentEntry {
   verified_by?: string;
   credit?: string;
   credit_url?: string;
+  featured_rank?: number;
 }

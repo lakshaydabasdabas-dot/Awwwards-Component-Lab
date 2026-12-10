@@ -62,6 +62,7 @@ function normalizeEntry(raw: Partial<ComponentEntry>, fallbackPath = ''): Compon
     accepted: Boolean(raw.accepted) && (typeof raw.total_score === 'number' ? raw.total_score >= 90 : false),
     credit: raw.credit || undefined,
     credit_url: raw.credit_url || undefined,
+    featured_rank: typeof extra.featured_rank === 'number' ? extra.featured_rank : undefined,
   };
 }
 
@@ -117,7 +118,7 @@ function buildCatalog(): ComponentEntry[] {
   });
 
   return [...byPath.values()]
-    .sort((a, b) => a.category.localeCompare(b.category) || a.id.localeCompare(b.id))
+    .sort((a, b) => (b.featured_rank ?? 0) - (a.featured_rank ?? 0) || a.category.localeCompare(b.category) || a.id.localeCompare(b.id))
     .flatMap((base) => {
       const modes: InteractionMode[] =
         Array.isArray(base.interaction_modes)
@@ -135,7 +136,7 @@ function buildCatalog(): ComponentEntry[] {
 }
 
 const DEFAULT_FILTERS: ShowcaseFilters = {
-  interactionMode: 'cursor',
+  interactionMode: 'scroll',
   search: '',
   category: '',
   visualStyle: '',
@@ -231,7 +232,7 @@ export function ShowcaseApp() {
             Awwwards Component Lab
           </h1>
           <p className="mt-3 text-[#9ca3af] max-w-2xl">
-            Explore interactive components across 2 interaction modes — Cursor Movement and Scroll. Switch tabs below to inspect each mode.
+            Explore interactive components across 2 interaction modes — Scroll and Cursor Movement. Switch tabs below to inspect each mode.
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2.5 shrink-0">

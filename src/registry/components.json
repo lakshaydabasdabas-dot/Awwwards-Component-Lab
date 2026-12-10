@@ -12845,6 +12845,74 @@
         "reusability": 4
       },
       "verified_by": "sub_9_manual_w27"
+    },
+    {
+      "id": "COMP-392",
+      "name": "StackedArchiveDeckScroll",
+      "category": "04-cards",
+      "file": "src/components/04-cards/COMP-392-StackedArchiveDeckScroll.tsx",
+      "owner": "showcase-curated",
+      "status": "production-ready",
+      "accepted": true,
+      "total_score": 95.0,
+      "featured_rank": 2,
+      "palette": "Warm Stone #F6F3EC / Obsidian #141413 / Swiss Vermilion #E04826",
+      "tech": "Vertical scroll depth-peeling 3D card stack (perspective transforms + keyboard stepping)",
+      "description": "Depth-peeling editorial card stack where scrolling peels foreground cards upward while lifting stacked exhibition plates below.",
+      "source_path": "src/components/04-cards/COMP-392-StackedArchiveDeckScroll.tsx",
+      "owner_agent": "showcase-curated",
+      "visual_style": "Swiss Editorial Warm Stone #F6F3EC / Obsidian #141413 / Vermilion #E04826",
+      "interaction_type": "Scroll-driven stacked depth-peel cards with jump rail",
+      "interaction_modes": [
+        "scroll"
+      ],
+      "preview_desktop": "/qa/previews/desktop/COMP-392-StackedArchiveDeckScroll-desktop.png",
+      "preview_mobile": "/qa/previews/mobile/COMP-392-StackedArchiveDeckScroll-mobile.png",
+      "scores": {
+        "visual_originality": 19,
+        "visual_craftsmanship": 19,
+        "interaction_quality": 14,
+        "typography_composition": 10,
+        "responsive_behaviour": 9,
+        "accessibility": 9,
+        "performance": 10,
+        "reusability": 5
+      },
+      "verified_by": "manual-qa"
+    },
+    {
+      "id": "COMP-393",
+      "name": "OrbitalFanCardsScroll",
+      "category": "04-cards",
+      "file": "src/components/04-cards/COMP-393-OrbitalFanCardsScroll.tsx",
+      "owner": "showcase-curated",
+      "status": "production-ready",
+      "accepted": true,
+      "total_score": 94.0,
+      "featured_rank": 1,
+      "palette": "Midnight Slate #0B1220 / Champagne #F5D08A / Glacial Cyan #38BDF8",
+      "tech": "Scroll-driven parametric curved 3D fan carousel (radial glow + arc focus)",
+      "description": "Vertical-to-orbital fan carousel sweeping studio cards across a concave 3D arc spotlighting each active card on scroll.",
+      "source_path": "src/components/04-cards/COMP-393-OrbitalFanCardsScroll.tsx",
+      "owner_agent": "showcase-curated",
+      "visual_style": "Midnight Slate #0B1220 / Champagne #F5D08A / Glacial Cyan #38BDF8",
+      "interaction_type": "Scroll-driven curved orbital fan card arc",
+      "interaction_modes": [
+        "scroll"
+      ],
+      "preview_desktop": "/qa/previews/desktop/COMP-393-OrbitalFanCardsScroll-desktop.png",
+      "preview_mobile": "/qa/previews/mobile/COMP-393-OrbitalFanCardsScroll-mobile.png",
+      "scores": {
+        "visual_originality": 19,
+        "visual_craftsmanship": 19,
+        "interaction_quality": 14,
+        "typography_composition": 9,
+        "responsive_behaviour": 9,
+        "accessibility": 9,
+        "performance": 10,
+        "reusability": 5
+      },
+      "verified_by": "manual-qa"
     }
   ],
   "rejected": [

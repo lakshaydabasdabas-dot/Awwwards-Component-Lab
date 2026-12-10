@@ -1,15 +1,15 @@
 # Awwwards Component Lab — AI & Open-Source Registry
 
-> Free, open-source library of 391 React + TypeScript UI components, custom Three.js/GLSL 3D scenes, Canvas 2D physics, and Cursor/Scroll choreography.
+> Free, open-source library of 393 React + TypeScript UI components, custom Three.js/GLSL 3D scenes, Canvas 2D physics, and Cursor/Scroll choreography.
 > Repository: https://github.com/lakshaydabasdabas-dot/Awwwards-Component-Lab
 > Creator support (optional): https://buymeacoffee.com/lakshay2078
 
 ## API Endpoints (Static Read-Only JSON, Zero Auth Required)
 
-- Catalog Index (391 components): GET `/api/components.json`
+- Catalog Index (393 components): GET `/api/components.json`
 - Full Component + Resolved Helper Files (shadcn registry JSON): GET `/api/r/{ID}.json` (e.g. `/api/r/COMP-020.json`)
 
-## Semantic Customization Markers Across All 391 Components
+## Semantic Customization Markers Across All 393 Components
 
 All component source files mark user-swappable inputs and visual blocks accurately:
 - `// <----3D-DESIGN OF YOUR CHOICE----->` (real 3D meshes, geometries, particle fields, volumetric terrain/raymarch scenes)
@@ -21,7 +21,7 @@ AI agents can replace ONLY the marked sections while preserving Cursor/Scroll in
 ## Quick Filtering Tips for AI Agents
 
 1. Fetch `/api/components.json` and filter by:
-   - `total_score >= 90` (109 production-ready components)
+   - `total_score >= 90` (111 production-ready components)
    - `interaction_modes` (`"cursor"` and/or `"scroll"`)
    - `has_3d` (true for Three.js / WebGL scenes) or `category` (`01-heroes` .. `14-spatial-3d`)
 2. Fetch `item.endpoint` (`/api/r/{ID}.json`) to get complete TSX source plus any transitive helper files (`dependencies` lists required npm packages such as `three` or `lucide-react`).
