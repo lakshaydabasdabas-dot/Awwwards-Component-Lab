@@ -1,0 +1,12 @@
+{
+  "id": "COMP-136",
+  "name": "AsymmetricCompositions",
+  "category": "09-ecommerce",
+  "file": "src/components/09-ecommerce/COMP-136-AsymmetricCompositions.tsx",
+  "owner": "sub_2_w1",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "bespoke art-directed world",
+  "tech": "Three.js custom GLSL / Canvas 2D / procedural SVG"
+}

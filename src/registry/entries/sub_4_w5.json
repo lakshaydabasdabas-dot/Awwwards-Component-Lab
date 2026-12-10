@@ -1,0 +1,74 @@
+[
+  {
+    "id": "COMP-097",
+    "name": "MonochromaticTunnel",
+    "category": "06-scroll",
+    "file": "src/components/06-scroll/COMP-097-MonochromaticTunnel.tsx",
+    "description": "Scroll-driven monochromatic visual system with Three.js custom GLSL displacement tunnel, volumetric grain, iridescent fresnel, BackSide raymarched-style tube, and floating accent spheres.",
+    "palette": { "base": "#06070a", "accent": "#6366f1" },
+    "techniques": ["Three.js", "GLSL", "displacement", "volumetric grain", "fresnel", "BackSide"],
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-098",
+    "name": "ContrastType",
+    "category": "06-scroll",
+    "file": "src/components/06-scroll/COMP-098-ContrastType.tsx",
+    "description": "High-contrast typography system with Canvas 2D kinetic type, variable-width optical letterforms, magnetic letter spring choreography, and scroll parallax.",
+    "palette": { "base": "#f5f3ee", "accent": "#ff3b00" },
+    "techniques": ["Canvas 2D", "kinetic type", "optical letterforms", "magnetic springs", "scroll parallax"],
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-099",
+    "name": "MagneticNav",
+    "category": "06-scroll",
+    "file": "src/components/06-scroll/COMP-099-MagneticNav.tsx",
+    "description": "Experimental navigation with Canvas 2D verlet/magnetic spring field, cursor pull + particle wake, keyboard-navigable ARIA, and glow trails.",
+    "palette": { "base": "#0b1712", "accent": "#8fd694" },
+    "techniques": ["Canvas 2D", "verlet", "magnetic springs", "particle wake", "ARIA keyboard"],
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-100",
+    "name": "MaterialTreatments",
+    "category": "06-scroll",
+    "file": "src/components/06-scroll/COMP-100-MaterialTreatments.tsx",
+    "description": "Glass, metallic and liquid material treatments with Three.js GLSL iridescent fresnel, metallic raymarched spheres, FBM liquid displacement, ACES tone mapping.",
+    "palette": { "base": "#eae8e3", "accent": "#c85a32" },
+    "techniques": ["Three.js", "GLSL", "iridescent fresnel", "raymarched spheres", "FBM liquid", "ACES tone mapping"],
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-101",
+    "name": "SwissGrid",
+    "category": "06-scroll",
+    "file": "src/components/06-scroll/COMP-101-SwissGrid.tsx",
+    "description": "Swiss international typography with modular 6-column grid, clamp variable-width typography, flush-left/ragged-right, SVG feTurbulence displacement masthead distortion, scroll-reveal stagger.",
+    "palette": { "base": "#fffdf7", "accent": "#2563eb" },
+    "techniques": ["Swiss grid", "clamp typography", "feTurbulence", "feDisplacementMap", "scroll-reveal", "ARIA grid"],
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-102",
+    "name": "NeonBrutalistDeck",
+    "category": "06-scroll",
+    "file": "src/components/06-scroll/COMP-102-NeonBrutalistDeck.tsx",
+    "description": "Neo-brutalism with hard borders, thick no-blur shadows, knockout outlines, kinetic overlapping card deck, pointer spring choreography, and drag physics.",
+    "palette": { "base": "#fef3c7", "accent": "#f43f5e", "ink": "#111827" },
+    "techniques": ["Neo-brutalist", "hard borders", "no-blur shadows", "knockout outlines", "pointer springs", "drag physics"],
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  }
+]

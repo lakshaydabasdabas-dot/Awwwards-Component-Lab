@@ -1,0 +1,13 @@
+{
+  "id": "COMP-245",
+  "name": "MonochromeKineticSystem (Legacy 06:55)",
+  "category": "03-typography",
+  "file": "src/components/03-typography/COMP-245-MonochromeKineticSystem.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (03-typography/COMP-037-MonochromeKineticSystem.tsx). Pending visual QA & improvements."
+}

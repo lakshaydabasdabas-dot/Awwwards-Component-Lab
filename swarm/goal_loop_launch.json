@@ -1,0 +1,23 @@
+{
+  "project_dir": "/home/lakshay/Desktop/projects/frontend-design/awwwards-component-lab",
+  "preset_id": "awwwards-frontend-lab-60",
+  "execution_mode": "build",
+  "max_leads": 10,
+  "max_writers": 60,
+  "max_worker_turns": 56,
+  "raised_output_tokens": 16384,
+  "upper_model_tier": "premium",
+  "pin_model": true,
+  "allow_escalation": false,
+  "allow_addition": true,
+  "addition_models": [
+    "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  ],
+  "use_tor": false,
+  "use_tor_tools": false,
+  "apply_changes": true,
+  "goal_check": "python3 scripts/check_goal.py",
+  "mission": "# FRESH GOD-LEVEL REBOOT: AWWWARDS SITE-OF-THE-YEAR COMPONENT LABORATORY (200+ @ >=90/100)\n\nCRITICAL MANDATE FROM USER: Everything from the prior run was erased because too many components were weak, repetitive, buggy, or dark-lime clones. Start COMPLETELY FRESH and build 200+ genuinely INSANE, museum-grade Lusion / Igloo / Active Theory / Obys / Rauno / Teenage Engineering caliber React 19 + TypeScript + Tailwind v4 + Three.js components.\n\nSTRICT TECHNICAL & CREATIVE RULES (ZERO TOLERANCE FOR PRIOR MISTAKES):\n1. BESPOKE VISUAL WORLDS (ZERO CLONING): Showcase chrome is `#09090b/#d9ff3f` \u2014 components are STRICTLY FORBIDDEN from cloning `#09090b + #d9ff3f`! Every aesthetic MUST inhabit its own art-directed color & typography world (Swiss Ivory/Vermilion, Warm Editorial Bone/Burgundy, Obsidian Indigo GLSL, Botanical Deep Green, Bauhaus Cream/Cobalt, Mineral Stone, Cyber Phosphor, etc.).\n2. INSTANT INTERACTIVE MOUNT & HOOK SAFETY: NEVER wrap components in `useState('loading')` + `setTimeout` boilerplate, NEVER place React hooks (`useState`, `useEffect`, `useCallback`, `useMemo`, `useRef`) after early `return`s (causes runtime hook crashes!), NEVER use external `picsum.photos` / `unsplash.com` URLs (synthesize custom Three.js GLSL shaders, Canvas 2D fluid/particle physics, and procedural SVG `<feTurbulence>` artwork), and NEVER require props (`export function COMP_NNN_Name` + `export default` with rich standalone defaults).\n3. EXACT FILE HYGIENE: Builders write ONLY `src/components/<category>/COMP-<NNN>-<PascalName>.tsx` (`COMP-001`..`COMP-216`) + metadata slice `src/registry/entries/{wid}.json` (`accepted: false, total_score: 0`). NEVER run bare `tsc` (use `npm run typecheck`), NEVER create root `preview*.html`/`vite.*.config.ts`/`tsconfig.*.json` temp files (use `python3 scripts/preview_comp.py <file.tsx>` which tests headless Chrome `/?preview=` + WebGL2 + mobile 390px overflow + captures PNGs!), and leave `reports/ceo_visual_record.md` exclusively for CEO.\n4. SEPARATION OF QA & CEO VISUAL REVIEWS: Builders self-check via `quality_audit.py`, `preview_comp.py`, and `inspect_image`. Independent QA (`sub_9_w1..w6`) inspects actual rendered PNGs via `inspect_image`, rejects anything `<90` into `docs/REJECTED_COMPONENTS.md`, and records scores ONLY in `qa/scores_slice_sub_9_*.json`. Integration (`sub_10`) runs `python3 scripts/sync_registry.py` and `python3 scripts/check_goal.py`. CEO (`root`) inspects PNGs via `vision_requests` (`reports/visual_reviews.jsonl` + `reports/ceo_visual_record.md`) and iterates until `python3 scripts/check_goal.py` returns exit 0.",
+  "notes": "Fresh reboot on nvidia/nemotron-3.5-super-vl-120b-a12b (pin_model=true, reasoning_effort=max, 48 key shards K_01..K_48, 56 default / 90 max extension turns, live CDP runtime + anti-slop check_goal.py gate).",
+  "use_sandbox": false
+}

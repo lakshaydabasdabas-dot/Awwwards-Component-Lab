@@ -1,0 +1,74 @@
+[
+  {
+    "id": "COMP-025",
+    "name": "CinematicDarkNav",
+    "category": "02-navigation",
+    "path": "src/components/02-navigation/COMP-025-CinematicDarkNav.tsx",
+    "technique": "Three.js WebGL displacement GLSL shader, iridescent fresnel, volumetric grain",
+    "palette": "Obsidian Indigo #06070A / Mercury #6366F1",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental",
+    "owner": "sub_2_w5"
+  },
+  {
+    "id": "COMP-026",
+    "name": "OrganicFluidNav",
+    "category": "02-navigation",
+    "path": "src/components/02-navigation/COMP-026-OrganicFluidNav.tsx",
+    "technique": "Canvas 2D verlet particle mesh, soft trails, mouse repulsion",
+    "palette": "Botanical Deep Green #0B1712 / #8FD694",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental",
+    "owner": "sub_2_w5"
+  },
+  {
+    "id": "COMP-027",
+    "name": "MaximalistNav",
+    "category": "02-navigation",
+    "path": "src/components/02-navigation/COMP-027-MaximalistNav.tsx",
+    "technique": "Canvas 2D shifting clip-path mask blobs, overlapping editorial typography, rotating layers",
+    "palette": "Editorial Bone #F6F1E7 / Burgundy #8B2635",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental",
+    "owner": "sub_2_w5"
+  },
+  {
+    "id": "COMP-028",
+    "name": "RetroFuturistNav",
+    "category": "02-navigation",
+    "path": "src/components/02-navigation/COMP-028-RetroFuturistNav.tsx",
+    "technique": "SVG feTurbulence/feDisplacementMap glitch filter, CRT scanlines, chromatic double-render",
+    "palette": "Obsidian Indigo #06070A / Mercury #6366F1 / Cyan #22D3EE",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental",
+    "owner": "sub_2_w5"
+  },
+  {
+    "id": "COMP-029",
+    "name": "CyberneticNav",
+    "category": "02-navigation",
+    "path": "src/components/02-navigation/COMP-029-CyberneticNav.tsx",
+    "technique": "Three.js WebGL displacement GLSL, iridescent fresnel, volumetric grain, scanline pulse",
+    "palette": "Cyber Phosphor #00F5FF / Deep #001E36",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental",
+    "owner": "sub_2_w5"
+  },
+  {
+    "id": "COMP-030",
+    "name": "Spatial3DNav",
+    "category": "02-navigation",
+    "path": "src/components/02-navigation/COMP-030-Spatial3DNav.tsx",
+    "technique": "Three.js kinetic 3D card field, orbital camera, Phong lighting, rotating deck",
+    "palette": "Bauhaus Cream #FFFDF7 / Cobalt #2563EB",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental",
+    "owner": "sub_2_w5"
+  }
+]

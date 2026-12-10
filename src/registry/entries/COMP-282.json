@@ -1,0 +1,13 @@
+{
+  "id": "COMP-282",
+  "name": "PlayfulGeometric (Legacy 06:55)",
+  "category": "05-galleries",
+  "file": "src/components/05-galleries/COMP-282-PlayfulGeometric.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Interactive SVG / Motion",
+  "description": "Restored from 06:55 workspace (05-galleries/COMP-074-PlayfulGeometric.tsx). Pending visual QA & improvements."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "COMP-308",
+  "name": "CyberneticNeuralButton (Legacy 06:55)",
+  "category": "07-buttons",
+  "file": "src/components/07-buttons/COMP-308-CyberneticNeuralButton.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (07-buttons/COMP-116-CyberneticNeuralButton.tsx). Pending visual QA & improvements."
+}

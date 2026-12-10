@@ -1,0 +1,13 @@
+{
+  "id": "COMP-327",
+  "name": "GlassMetallicLiquidViz (Legacy 06:55)",
+  "category": "08-data-viz",
+  "file": "src/components/08-data-viz/COMP-327-GlassMetallicLiquidViz.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (08-data-viz/GlassMetallicLiquidViz.tsx). Pending visual QA & improvements."
+}

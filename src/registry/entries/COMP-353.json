@@ -1,0 +1,13 @@
+{
+  "id": "COMP-353",
+  "name": "MaximalistForm (Legacy 06:55)",
+  "category": "11-forms",
+  "file": "src/components/11-forms/COMP-353-MaximalistForm.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Interactive SVG / Motion",
+  "description": "Restored from 06:55 workspace (11-forms/COMP-167-MaximalistForm.tsx). Pending visual QA & improvements."
+}

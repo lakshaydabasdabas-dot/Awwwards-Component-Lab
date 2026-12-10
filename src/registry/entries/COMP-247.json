@@ -1,0 +1,13 @@
+{
+  "id": "COMP-247",
+  "name": "ExperimentalTypeNav (Legacy 06:55)",
+  "category": "03-typography",
+  "file": "src/components/03-typography/COMP-247-ExperimentalTypeNav.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Interactive SVG / Motion",
+  "description": "Restored from 06:55 workspace (03-typography/COMP-039-ExperimentalTypeNav.tsx). Pending visual QA & improvements."
+}

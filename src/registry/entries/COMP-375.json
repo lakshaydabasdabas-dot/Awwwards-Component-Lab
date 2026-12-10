@@ -1,0 +1,13 @@
+{
+  "id": "COMP-375",
+  "name": "Minimalist-Luxury (Legacy 06:55)",
+  "category": "14-spatial-3d",
+  "file": "src/components/14-spatial-3d/COMP-375-Minimalist-Luxury.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (14-spatial-3d/COMP-204-Minimalist-Luxury.tsx). Pending visual QA & improvements."
+}

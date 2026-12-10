@@ -1,0 +1,13 @@
+{
+  "id": "COMP-337",
+  "name": "Spatial3D-God (Legacy 06:55)",
+  "category": "09-ecommerce",
+  "file": "src/components/09-ecommerce/COMP-337-Spatial3D-God.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (09-ecommerce/COMP-150-Spatial3D-God.tsx). Pending visual QA & improvements."
+}

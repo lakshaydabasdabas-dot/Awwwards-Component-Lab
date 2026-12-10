@@ -1,0 +1,13 @@
+{
+  "id": "COMP-331",
+  "name": "RetroFuturismDashboard (Legacy 06:55)",
+  "category": "08-data-viz",
+  "file": "src/components/08-data-viz/COMP-331-RetroFuturismDashboard.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Canvas 2D Physics",
+  "description": "Restored from 06:55 workspace (08-data-viz/RetroFuturismDashboard.tsx). Pending visual QA & improvements."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "COMP-300",
+  "name": "God-MaterialTreatments (Legacy 06:55)",
+  "category": "06-scroll",
+  "file": "src/components/06-scroll/COMP-300-God-MaterialTreatments.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (06-scroll/COMP-100-God-MaterialTreatments.tsx). Pending visual QA & improvements."
+}

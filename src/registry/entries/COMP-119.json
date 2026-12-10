@@ -1,0 +1,12 @@
+{
+  "id": "COMP-119",
+  "name": "ExperimentalNavigationTrigger",
+  "category": "07-buttons",
+  "file": "src/components/07-buttons/COMP-119-ExperimentalNavigationTrigger.tsx",
+  "owner": "sub_2_w1",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "bespoke art-directed world",
+  "tech": "Three.js custom GLSL / Canvas 2D / procedural SVG"
+}

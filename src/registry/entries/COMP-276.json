@@ -1,0 +1,13 @@
+{
+  "id": "COMP-276",
+  "name": "CinematicDarkCard (Legacy 06:55)",
+  "category": "04-cards",
+  "file": "src/components/04-cards/COMP-276-CinematicDarkCard.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (04-cards/CinematicDarkCard.tsx). Pending visual QA & improvements."
+}

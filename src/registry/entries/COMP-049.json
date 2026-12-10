@@ -1,0 +1,12 @@
+{
+  "id": "COMP-049",
+  "name": "CyberneticTypography",
+  "category": "03-typography",
+  "file": "src/components/03-typography/COMP-049-CyberneticTypography.tsx",
+  "owner": "sub_2_w1",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "bespoke art-directed world",
+  "tech": "Three.js custom GLSL / Canvas 2D / procedural SVG"
+}

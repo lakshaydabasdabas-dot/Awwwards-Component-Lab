@@ -1,0 +1,13 @@
+{
+  "id": "COMP-280",
+  "name": "SwissGridCard (Legacy 06:55)",
+  "category": "04-cards",
+  "file": "src/components/04-cards/COMP-280-SwissGridCard.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (04-cards/SwissGridCard.tsx). Pending visual QA & improvements."
+}

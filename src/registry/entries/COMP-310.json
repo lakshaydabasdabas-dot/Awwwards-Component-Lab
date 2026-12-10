@@ -1,0 +1,13 @@
+{
+  "id": "COMP-310",
+  "name": "ArchitecturalInterfacesNav (Legacy 06:55)",
+  "category": "07-buttons",
+  "file": "src/components/07-buttons/COMP-310-ArchitecturalInterfacesNav.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (07-buttons/COMP-118-ArchitecturalInterfacesNav.tsx). Pending visual QA & improvements."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "COMP-249",
+  "name": "Spatial3D-God (Legacy 06:55)",
+  "category": "03-typography",
+  "file": "src/components/03-typography/COMP-249-Spatial3D-God.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (03-typography/COMP-050-Spatial3D-God.tsx). Pending visual QA & improvements."
+}

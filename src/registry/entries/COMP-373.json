@@ -1,0 +1,13 @@
+{
+  "id": "COMP-373",
+  "name": "Swiss-International-Typography (Legacy 06:55)",
+  "category": "14-spatial-3d",
+  "file": "src/components/14-spatial-3d/COMP-373-Swiss-International-Typography.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (14-spatial-3d/COMP-201-Swiss-International-Typography.tsx). Pending visual QA & improvements."
+}

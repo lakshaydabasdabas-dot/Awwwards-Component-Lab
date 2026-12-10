@@ -1,0 +1,13 @@
+{
+  "id": "COMP-354",
+  "name": "RetroFuturismForm (Legacy 06:55)",
+  "category": "11-forms",
+  "file": "src/components/11-forms/COMP-354-RetroFuturismForm.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (11-forms/COMP-168-RetroFuturismForm.tsx). Pending visual QA & improvements."
+}

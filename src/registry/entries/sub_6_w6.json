@@ -1,0 +1,62 @@
+[
+  {
+    "id": "COMP-175",
+    "name": "COMP-175-GenerativeFooter",
+    "category": "12-footers",
+    "file": "src/components/12-footers/COMP-175-GenerativeFooter.tsx",
+    "owner": "sub_6_w6",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-176",
+    "name": "COMP-176-AsymmetricFooter",
+    "category": "12-footers",
+    "file": "src/components/12-footers/COMP-176-AsymmetricFooter.tsx",
+    "owner": "sub_6_w6",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-177",
+    "name": "COMP-177-MonochromaticFooter",
+    "category": "12-footers",
+    "file": "src/components/12-footers/COMP-177-MonochromaticFooter.tsx",
+    "owner": "sub_6_w6",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-178",
+    "name": "COMP-178-HighContrastFooter",
+    "category": "12-footers",
+    "file": "src/components/12-footers/COMP-178-HighContrastFooter.tsx",
+    "owner": "sub_6_w6",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-179",
+    "name": "COMP-179-ExperimentalNavFooter",
+    "category": "12-footers",
+    "file": "src/components/12-footers/COMP-179-ExperimentalNavFooter.tsx",
+    "owner": "sub_6_w6",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-180",
+    "name": "COMP-180-LiquidMaterialsFooter",
+    "category": "12-footers",
+    "file": "src/components/12-footers/COMP-180-LiquidMaterialsFooter.tsx",
+    "owner": "sub_6_w6",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  }
+]

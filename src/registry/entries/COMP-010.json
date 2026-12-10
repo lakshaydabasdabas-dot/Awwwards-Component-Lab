@@ -1,0 +1,12 @@
+{
+  "id": "COMP-010",
+  "name": "Spatial3DInterface",
+  "category": "01-heroes",
+  "file": "src/components/01-heroes/COMP-010-Spatial3DInterface.tsx",
+  "owner": "sub_2_w1",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "bespoke art-directed world",
+  "tech": "Three.js custom GLSL / Canvas 2D / procedural SVG"
+}

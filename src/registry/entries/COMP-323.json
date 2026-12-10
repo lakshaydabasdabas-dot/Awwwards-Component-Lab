@@ -1,0 +1,13 @@
+{
+  "id": "COMP-323",
+  "name": "CinematicDark (Legacy 06:55)",
+  "category": "08-data-viz",
+  "file": "src/components/08-data-viz/COMP-323-CinematicDark.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (08-data-viz/Comp125CinematicDark.tsx). Pending visual QA & improvements."
+}

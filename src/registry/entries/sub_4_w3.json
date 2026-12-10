@@ -1,0 +1,62 @@
+[
+  {
+    "id": "COMP-085",
+    "name": "CinematicDarkGallery",
+    "category": "05-galleries",
+    "description": "Cinematic dark gallery with custom GLSL displacement, iridescent fresnel, volumetric grain, and pointer-attracted displacement field.",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental",
+    "owner": "sub_4_w3"
+  },
+  {
+    "id": "COMP-086",
+    "name": "OrganicFluidGallery",
+    "category": "05-galleries",
+    "description": "Organic fluid gallery with Canvas 2D metaball distance field, verlet spring particles, and pointer-attracting fluid.",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental",
+    "owner": "sub_4_w3"
+  },
+  {
+    "id": "COMP-087",
+    "name": "MaximalistGallery",
+    "category": "05-galleries",
+    "description": "Maximalist visual systems gallery with SVG feTurbulence distortion masks, saturated color fields, and layered pattern systems.",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental",
+    "owner": "sub_4_w3"
+  },
+  {
+    "id": "COMP-088",
+    "name": "RetroFuturistGallery",
+    "category": "05-galleries",
+    "description": "Retro-futurist gallery with CRT turbulence distortion, neon SVG masks, and phosphor HUD readouts.",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental",
+    "owner": "sub_4_w3"
+  },
+  {
+    "id": "COMP-089",
+    "name": "CyberneticScroll",
+    "category": "06-scroll",
+    "description": "Cybernetic scroll interface with Canvas 2D wave field, horizontal sweep scanline, and spring-scrolled narrative spine.",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental",
+    "owner": "sub_4_w3"
+  },
+  {
+    "id": "COMP-090",
+    "name": "Spatial3D",
+    "category": "06-scroll",
+    "description": "Spatial and 3D interface with custom GLSL displacement, iridescent fresnel, volumetric grain, and raymarched metaball core.",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental",
+    "owner": "sub_4_w3"
+  }
+]

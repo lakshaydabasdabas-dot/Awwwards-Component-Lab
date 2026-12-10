@@ -1,0 +1,13 @@
+{
+  "id": "COMP-385",
+  "name": "Spatial3D (Legacy 06:55)",
+  "category": "14-spatial-3d",
+  "file": "src/components/14-spatial-3d/COMP-385-Spatial3D.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (14-spatial-3d/Comp210Spatial3D.tsx). Pending visual QA & improvements."
+}

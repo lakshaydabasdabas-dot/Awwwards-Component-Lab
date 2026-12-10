@@ -1,0 +1,13 @@
+{
+  "id": "COMP-347",
+  "name": "PlayfulGeometric-God (Legacy 06:55)",
+  "category": "10-editorial",
+  "file": "src/components/10-editorial/COMP-347-PlayfulGeometric-God.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Canvas 2D Physics",
+  "description": "Restored from 06:55 workspace (10-editorial/COMP154-PlayfulGeometric-God.tsx). Pending visual QA & improvements."
+}

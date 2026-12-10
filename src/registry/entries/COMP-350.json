@@ -1,0 +1,13 @@
+{
+  "id": "COMP-350",
+  "name": "AsymmetricCompositions-God (Legacy 06:55)",
+  "category": "10-editorial",
+  "file": "src/components/10-editorial/COMP-350-AsymmetricCompositions-God.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Interactive SVG / Motion",
+  "description": "Restored from 06:55 workspace (10-editorial/COMP156-AsymmetricCompositions-God.tsx). Pending visual QA & improvements."
+}

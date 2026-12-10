@@ -1,0 +1,13 @@
+{
+  "id": "COMP-340",
+  "name": "GlassMetallicLiquid (Legacy 06:55)",
+  "category": "10-editorial",
+  "file": "src/components/10-editorial/COMP-340-GlassMetallicLiquid.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (10-editorial/COMP-160-GlassMetallicLiquid.tsx). Pending visual QA & improvements."
+}

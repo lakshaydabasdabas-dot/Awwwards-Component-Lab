@@ -1,0 +1,13 @@
+{
+  "id": "COMP-292",
+  "name": "InteractiveStorytelling (Legacy 06:55)",
+  "category": "06-scroll",
+  "file": "src/components/06-scroll/COMP-292-InteractiveStorytelling.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (06-scroll/COMP-092-InteractiveStorytelling.tsx). Pending visual QA & improvements."
+}

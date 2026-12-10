@@ -1,0 +1,12 @@
+{
+  "id": "COMP-185",
+  "name": "CinematicDarkFooter",
+  "category": "13-experimental",
+  "file": "src/components/13-experimental/COMP-185-CinematicDarkFooter.tsx",
+  "owner": "sub_2_w1",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "bespoke art-directed world",
+  "tech": "Three.js custom GLSL / Canvas 2D / procedural SVG"
+}

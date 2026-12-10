@@ -1,0 +1,12 @@
+{
+  "id": "COMP-134",
+  "name": "PlayfulGeometricInterfaces",
+  "category": "08-data-viz",
+  "file": "src/components/08-data-viz/COMP-134-PlayfulGeometricInterfaces.tsx",
+  "owner": "sub_2_w1",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "bespoke art-directed world",
+  "tech": "Three.js custom GLSL / Canvas 2D / procedural SVG"
+}

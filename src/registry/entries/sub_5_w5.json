@@ -1,0 +1,74 @@
+[
+  {
+    "id": "COMP-133",
+    "name": "COMP_133_HighFashionEditorialViz",
+    "category": "08-data-viz",
+    "file": "src/components/08-data-viz/COMP-133-HighFashionEditorialViz.tsx",
+    "title": "High-Fashion Editorial Data-Viz",
+    "description": "Three.js GLSL iridescent fresnel ribbon data-sculpture + particle metrics, clamp variable-width optical typography, magnetic pointer tracking.",
+    "palette": "Swiss Ivory / Vermilion (#F5F3EE / #FF3B00)",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0
+  },
+  {
+    "id": "COMP-134",
+    "name": "COMP_134_PlayfulGeometricInterfaces",
+    "category": "08-data-viz",
+    "file": "src/components/08-data-viz/COMP-134-PlayfulGeometricInterfaces.tsx",
+    "title": "Playful Geometric Interfaces",
+    "description": "Canvas 2D verlet-cloth physics, magnetic spring choreography, geometric nodes, connector springs, radial glow.",
+    "palette": "Bauhaus Cream / Cobalt (#FFFDF7 / #2563EB)",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0
+  },
+  {
+    "id": "COMP-135",
+    "name": "COMP_135_GenerativeProceduralVisuals",
+    "category": "09-ecommerce",
+    "file": "src/components/09-ecommerce/COMP-135-GenerativeProceduralVisuals.tsx",
+    "title": "Generative & Procedural Visuals",
+    "description": "Three.js raymarched metaballs GLSL fragment shader + volumetric grain, kinetic 3D forms, magnetic pointer tracking.",
+    "palette": "Botanical Deep Green (#0B1712 / #8FD694)",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0
+  },
+  {
+    "id": "COMP-136",
+    "name": "COMP_136_AsymmetricCompositions",
+    "category": "09-ecommerce",
+    "file": "src/components/09-ecommerce/COMP-136-AsymmetricCompositions.tsx",
+    "title": "Asymmetric Compositions",
+    "description": "Canvas 2D offset canvas modules, clip-path polygon shard masks, magnetic pointer tracking, rotating shard mesh.",
+    "palette": "Mineral Stone (#EAE8E3 / #C85A32)",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0
+  },
+  {
+    "id": "COMP-137",
+    "name": "COMP_137_MonochromaticVisualSystem",
+    "category": "09-ecommerce",
+    "file": "src/components/09-ecommerce/COMP-137-MonochromaticVisualSystem.tsx",
+    "title": "Monochromatic Visual System",
+    "description": "Three.js kinetic 3D card, iridescent fresnel GLSL, volumetric grain, magnetic pointer tracking.",
+    "palette": "Obsidian Indigo / Mercury (#06070A / #6366F1)",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0
+  },
+  {
+    "id": "COMP-138",
+    "name": "COMP_138_HighContrastTypography",
+    "category": "09-ecommerce",
+    "file": "src/components/09-ecommerce/COMP-138-HighContrastTypography.tsx",
+    "title": "High-Contrast Typography",
+    "description": "clamp variable-width optical typography, SVG feTurbulence/feDisplacementMap distortion, kinetic staggered words.",
+    "palette": "Swiss Ivory / Vermilion (#F5F3EE / #FF3B00)",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0
+  }
+]

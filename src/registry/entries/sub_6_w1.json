@@ -1,0 +1,56 @@
+[
+  {
+    "component_id": "COMP-145",
+    "name": "CinematicDarkConfigurator",
+    "category": "09-ecommerce",
+    "file": "src/components/09-ecommerce/COMP-145-CinematicDarkConfigurator.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "component_id": "COMP-146",
+    "name": "OrganicFluidLayout",
+    "category": "09-ecommerce",
+    "file": "src/components/09-ecommerce/COMP-146-OrganicFluidLayout.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "component_id": "COMP-147",
+    "name": "MaximalistVisualSystem",
+    "category": "09-ecommerce",
+    "file": "src/components/09-ecommerce/COMP-147-MaximalistVisualSystem.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "component_id": "COMP-148",
+    "name": "RetroFuturism",
+    "category": "09-ecommerce",
+    "file": "src/components/09-ecommerce/COMP-148-RetroFuturism.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "component_id": "COMP-149",
+    "name": "CyberneticInterface",
+    "category": "09-ecommerce",
+    "file": "src/components/09-ecommerce/COMP-149-CyberneticInterface.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "component_id": "COMP-150",
+    "name": "Spatial3DInterface",
+    "category": "10-editorial",
+    "file": "src/components/10-editorial/COMP-150-Spatial3DInterface.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  }
+]

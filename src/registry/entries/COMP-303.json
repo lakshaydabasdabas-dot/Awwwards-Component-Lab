@@ -1,0 +1,13 @@
+{
+  "id": "COMP-303",
+  "name": "GenerativeProceduralVisuals (Legacy 06:55)",
+  "category": "06-scroll",
+  "file": "src/components/06-scroll/COMP-303-GenerativeProceduralVisuals.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (06-scroll/GenerativeProceduralVisuals.tsx). Pending visual QA & improvements."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "COMP-217",
+  "name": "ObsidianCaustic",
+  "category": "15-threejs-lab",
+  "file": "src/components/15-threejs-lab/COMP-217-ObsidianCaustic.tsx",
+  "owner": "threejs-lab",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Obsidian Indigo #0A0A12 + Deep Violet #6B4AFF + Neon Cyan #00F2FF",
+  "tech": "Three.js raymarched volumetric caustics GLSL fragment shader"
+}

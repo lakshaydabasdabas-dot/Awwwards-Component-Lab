@@ -1,0 +1,12 @@
+{
+  "id": "COMP-174",
+  "name": "PlayfulGeometricForm",
+  "category": "11-forms",
+  "file": "src/components/11-forms/COMP-174-PlayfulGeometricForm.tsx",
+  "owner": "sub_2_w1",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "bespoke art-directed world",
+  "tech": "Three.js custom GLSL / Canvas 2D / procedural SVG"
+}

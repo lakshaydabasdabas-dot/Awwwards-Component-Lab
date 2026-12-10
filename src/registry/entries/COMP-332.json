@@ -1,0 +1,13 @@
+{
+  "id": "COMP-332",
+  "name": "Spatial3DInterface (Legacy 06:55)",
+  "category": "08-data-viz",
+  "file": "src/components/08-data-viz/COMP-332-Spatial3DInterface.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Interactive SVG / Motion",
+  "description": "Restored from 06:55 workspace (08-data-viz/Spatial3DInterface.tsx). Pending visual QA & improvements."
+}

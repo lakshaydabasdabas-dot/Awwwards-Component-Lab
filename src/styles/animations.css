@@ -1,0 +1,238 @@
+@import "tailwindcss";
+
+/* Custom keyframe animations for experimental footer components.
+   All are gated behind prefers-reduced-motion in the components themselves. */
+
+@keyframes glint {
+  0% {
+    transform: translateX(-120%);
+    opacity: 0;
+  }
+  40% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateX(120%);
+    opacity: 0;
+  }
+}
+
+@keyframes glint-reverse {
+  0% {
+    transform: translateX(120%);
+    opacity: 0;
+  }
+  40% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateX(-120%);
+    opacity: 0;
+  }
+}
+
+@keyframes drift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  33% {
+    transform: translate3d(12%, -8%, 0) scale(1.04);
+  }
+  66% {
+    transform: translate3d(-10%, 6%, 0) scale(0.98);
+  }
+}
+
+@keyframes drift-reverse {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  33% {
+    transform: translate3d(-10%, 6%, 0) scale(0.98);
+  }
+  66% {
+    transform: translate3d(12%, -8%, 0) scale(1.04);
+  }
+}
+
+@keyframes breathe {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.04);
+    opacity: 0.92;
+  }
+}
+
+@keyframes breathe-reverse {
+  0%, 100% {
+    transform: scale(1.04);
+    opacity: 0.92;
+  }
+  50% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes orbit {
+  0% {
+    transform: rotate(0deg) translateX(28px) rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg) translateX(28px) rotate(-360deg);
+  }
+}
+
+@keyframes orbit-reverse {
+  0% {
+    transform: rotate(0deg) translateX(-28px) rotate(0deg);
+  }
+  100% {
+    transform: rotate(-360deg) translateX(-28px) rotate(360deg);
+  }
+}
+
+@keyframes slide-up {
+  0% {
+    transform: translate3d(0, 24px, 0);
+    opacity: 0;
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes slide-up-reverse {
+  0% {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(0, 24px, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes scale-fade {
+  0% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes scale-fade-reverse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -12px, 0);
+  }
+}
+
+@keyframes float-reverse {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, 12px, 0);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 16px rgba(255, 255, 255, 0.35);
+    opacity: 1;
+  }
+  50% {
+    box-shadow: 0 0 32px rgba(255, 255, 255, 0.7);
+    opacity: 0.85;
+  }
+}
+
+@keyframes pulse-glow-reverse {
+  0%, 100% {
+    box-shadow: 0 0 32px rgba(255, 255, 255, 0.7);
+    opacity: 0.85;
+  }
+  50% {
+    box-shadow: 0 0 16px rgba(255, 255, 255, 0.35);
+    opacity: 1;
+  }
+}
+
+@utility animate-breathe {
+  animation: breathe var(--duration-2000, 2000ms) ease-in-out infinite;
+}
+@utility animate-breathe-reverse {
+  animation: breathe-reverse var(--duration-2000, 2000ms) ease-in-out infinite;
+}
+@utility animate-orbit {
+  animation: orbit var(--duration-4000, 4000ms) linear infinite;
+}
+@utility animate-orbit-reverse {
+  animation: orbit-reverse var(--duration-4000, 4000ms) linear infinite;
+}
+@utility animate-slide-up {
+  animation: slide-up var(--duration-500, 500ms) var(--ease-expo, cubic-bezier(0.22, 1, 0.36, 1)) both;
+}
+@utility animate-slide-up-reverse {
+  animation: slide-up-reverse var(--duration-500, 500ms) var(--ease-expo, cubic-bezier(0.22, 1, 0.36, 1)) both;
+}
+@utility animate-scale-fade {
+  animation: scale-fade var(--duration-400, 400ms) var(--ease-spring, cubic-bezier(0.16, 1, 0.3, 1)) both;
+}
+@utility animate-scale-fade-reverse {
+  animation: scale-fade-reverse var(--duration-400, 400ms) var(--ease-spring, cubic-bezier(0.16, 1, 0.3, 1)) both;
+}
+@utility animate-float {
+  animation: float var(--duration-3000, 3000ms) ease-in-out infinite;
+}
+@utility animate-float-reverse {
+  animation: float-reverse var(--duration-3000, 3000ms) ease-in-out infinite;
+}
+@utility animate-pulse-glow {
+  animation: pulse-glow var(--duration-2000, 2000ms) ease-in-out infinite;
+}
+@utility animate-pulse-glow-reverse {
+  animation: pulse-glow-reverse var(--duration-2000, 2000ms) ease-in-out infinite;
+}
+@utility animate-glint {
+  animation: glint var(--duration-1500, 1500ms) ease-in-out infinite;
+}
+@utility animate-glint-reverse {
+  animation: glint-reverse var(--duration-1500, 1500ms) ease-in-out infinite;
+}
+@utility animate-drift {
+  animation: drift var(--duration-2500, 2500ms) ease-in-out infinite;
+}
+@utility animate-drift-reverse {
+  animation: drift-reverse var(--duration-2500, 2500ms) ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

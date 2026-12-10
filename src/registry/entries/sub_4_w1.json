@@ -1,0 +1,128 @@
+[
+  {
+    "id": "COMP-073",
+    "name": "COMP-073-HighFashionEditorial",
+    "category": "05-galleries",
+    "description": "High-fashion editorial gallery with Canvas 2D liquid metaball field, iridescent fresnel rim glow, SVG clip-path polygon mask, clamp() optical typography, and magnetic thumbnails.",
+    "visual_style": "editorial",
+    "interaction_type": "gallery",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0,
+    "palette": "Swiss Ivory / Vermilion (#F5F3EE / #FF3B00)",
+    "craft": "Canvas 2D metaballs, iridescent fresnel glow, clip-path polygon mask, clamp optical typography, magnetic thumbnails",
+    "entry_file": "src/components/05-galleries/COMP-073-HighFashionEditorial.tsx",
+    "owner": "sub_4_w1",
+    "props": {},
+    "accessibility": {
+      "aria": true,
+      "keyboard": true,
+      "reduced_motion": true
+    }
+  },
+  {
+    "id": "COMP-074",
+    "name": "COMP-074-PlayfulGeometricInterfaces",
+    "category": "05-galleries",
+    "description": "Playful geometric interfaces gallery with Canvas 2D metaball field, magnetic spring choreography, pulse/bounce accents, SVG feTurbulence distortion mask.",
+    "visual_style": "geometric",
+    "interaction_type": "gallery",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0,
+    "palette": "Bauhaus Cream / Cobalt (#FFFDF7 / #2563EB)",
+    "craft": "Canvas 2D metaballs, magnetic spring choreography, pulse accents, SVG feTurbulence distortion",
+    "entry_file": "src/components/05-galleries/COMP-074-PlayfulGeometricInterfaces.tsx",
+    "owner": "sub_4_w1",
+    "props": {},
+    "accessibility": {
+      "aria": true,
+      "keyboard": true,
+      "reduced_motion": true
+    }
+  },
+  {
+    "id": "COMP-075",
+    "name": "COMP-075-GenerativeProceduralVisuals",
+    "category": "05-galleries",
+    "description": "Generative and procedural visuals gallery with Canvas 2D Gray-Scott reaction-diffusion, verlet particle mesh, SVG feTurbulence displacement, volumetric grain.",
+    "visual_style": "procedural",
+    "interaction_type": "gallery",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0,
+    "palette": "Botanical Deep Green / Moss (#0B1712 / #8FD694)",
+    "craft": "Gray-Scott reaction-diffusion, verlet particle mesh, SVG feTurbulence displacement, volumetric grain",
+    "entry_file": "src/components/05-galleries/COMP-075-GenerativeProceduralVisuals.tsx",
+    "owner": "sub_4_w1",
+    "props": {},
+    "accessibility": {
+      "aria": true,
+      "keyboard": true,
+      "reduced_motion": true
+    }
+  },
+  {
+    "id": "COMP-076",
+    "name": "COMP-076-AsymmetricCompositions",
+    "category": "05-galleries",
+    "description": "Asymmetric compositions gallery with Canvas 2D kinetic golden-ratio cards, GLSL-like displacement shader emulation, SVG feTurbulence grain.",
+    "visual_style": "asymmetric",
+    "interaction_type": "gallery",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0,
+    "palette": "Mineral Stone / Terracotta (#EAE8E3 / #C85A32)",
+    "craft": "Kinetic asymmetric golden-ratio cards, GLSL-like displacement, SVG feTurbulence grain",
+    "entry_file": "src/components/05-galleries/COMP-076-AsymmetricCompositions.tsx",
+    "owner": "sub_4_w1",
+    "props": {},
+    "accessibility": {
+      "aria": true,
+      "keyboard": true,
+      "reduced_motion": true
+    }
+  },
+  {
+    "id": "COMP-077",
+    "name": "COMP-077-MonochromaticVisualSystems",
+    "category": "05-galleries",
+    "description": "Monochromatic visual systems gallery with Canvas 2D depth spheres, iridescent fresnel rim, SVG feTurbulence grain, single-hue visual system.",
+    "visual_style": "monochromatic",
+    "interaction_type": "gallery",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0,
+    "palette": "Obsidian Indigo / Mercury (#06070A / #6366F1)",
+    "craft": "Depth spheres, iridescent fresnel rim, SVG feTurbulence grain",
+    "entry_file": "src/components/05-galleries/COMP-077-MonochromaticVisualSystems.tsx",
+    "owner": "sub_4_w1",
+    "props": {},
+    "accessibility": {
+      "aria": true,
+      "keyboard": true,
+      "reduced_motion": true
+    }
+  },
+  {
+    "id": "COMP-078",
+    "name": "COMP-078-HighContrastTypography",
+    "category": "05-galleries",
+    "description": "High-contrast typography gallery with Canvas 2D kinetic variable-width type planes, clamp() optical typography, contrast bars, SVG feTurbulence distortion.",
+    "visual_style": "typography",
+    "interaction_type": "gallery",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0,
+    "palette": "Editorial Bone / Burgundy (#F6F1E7 / #8B2635)",
+    "craft": "Variable-width type planes, clamp optical typography, contrast bars, SVG feTurbulence distortion",
+    "entry_file": "src/components/05-galleries/COMP-078-HighContrastTypography.tsx",
+    "owner": "sub_4_w1",
+    "props": {},
+    "accessibility": {
+      "aria": true,
+      "keyboard": true,
+      "reduced_motion": true
+    }
+  }
+]

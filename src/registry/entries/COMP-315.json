@@ -1,0 +1,13 @@
+{
+  "id": "COMP-315",
+  "name": "BloomButton (Legacy 06:55)",
+  "category": "07-buttons",
+  "file": "src/components/07-buttons/COMP-315-BloomButton.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Interactive SVG / Motion",
+  "description": "Restored from 06:55 workspace (07-buttons/Comp114BloomButton.tsx). Pending visual QA & improvements."
+}

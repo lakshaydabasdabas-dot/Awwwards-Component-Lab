@@ -1,0 +1,259 @@
+{
+  "scores": {
+    "COMP-286": {
+      "scores": {
+        "visual_originality": 20,
+        "visual_craftsmanship": 20,
+        "interaction_quality": 15,
+        "typography_composition": 9,
+        "responsive_behaviour": 9,
+        "accessibility": 10,
+        "performance": 9,
+        "reusability": 4
+      },
+      "total_score": 96,
+      "accepted": true,
+      "verified_by": "sub_9_manual_w20",
+      "status": "production-ready",
+      "audit_notes": "Live Chrome & code audit (796 lines): Three.js/WebGL + shader pipeline (cursor+scroll), lum_std=68.7, buckets=139, reduced-motion=yes, zero runtime errors."
+    },
+    "COMP-287": {
+      "scores": {
+        "visual_originality": 17,
+        "visual_craftsmanship": 17,
+        "interaction_quality": 13,
+        "typography_composition": 7,
+        "responsive_behaviour": 9,
+        "accessibility": 9,
+        "performance": 9,
+        "reusability": 4
+      },
+      "total_score": 85,
+      "accepted": false,
+      "verified_by": "sub_9_manual_w20",
+      "status": "experimental",
+      "audit_notes": "Live Chrome & code audit (655 lines): Three.js/WebGL (cursor+scroll), lum_std=45.1, buckets=63, reduced-motion=yes, zero runtime errors. Limits: static type sizing."
+    },
+    "COMP-288": {
+      "scores": {
+        "visual_originality": 17,
+        "visual_craftsmanship": 17,
+        "interaction_quality": 14,
+        "typography_composition": 8,
+        "responsive_behaviour": 9,
+        "accessibility": 9,
+        "performance": 9,
+        "reusability": 4
+      },
+      "total_score": 87,
+      "accepted": false,
+      "verified_by": "sub_9_manual_w20",
+      "status": "experimental",
+      "audit_notes": "Live Chrome & code audit (572 lines): Canvas 2D + custom GLSL shader (cursor+scroll), lum_std=55.3, buckets=82, reduced-motion=yes, zero runtime errors. Limits: static type sizing."
+    },
+    "COMP-289": {
+      "scores": {
+        "visual_originality": 14,
+        "visual_craftsmanship": 17,
+        "interaction_quality": 13,
+        "typography_composition": 8,
+        "responsive_behaviour": 9,
+        "accessibility": 10,
+        "performance": 9,
+        "reusability": 5
+      },
+      "total_score": 85,
+      "accepted": false,
+      "verified_by": "sub_9_manual_w20",
+      "status": "experimental",
+      "audit_notes": "Live Chrome & code audit (547 lines): CSS/DOM (cursor+scroll), lum_std=49.2, buckets=162, reduced-motion=yes, zero runtime errors. Limits: static type sizing."
+    },
+    "COMP-290": {
+      "scores": {
+        "visual_originality": 16,
+        "visual_craftsmanship": 17,
+        "interaction_quality": 14,
+        "typography_composition": 8,
+        "responsive_behaviour": 9,
+        "accessibility": 10,
+        "performance": 9,
+        "reusability": 4
+      },
+      "total_score": 87,
+      "accepted": false,
+      "verified_by": "sub_9_manual_w20",
+      "status": "experimental",
+      "audit_notes": "Live Chrome & code audit (534 lines): Canvas 2D (cursor+scroll), lum_std=44.0, buckets=64, reduced-motion=yes, zero runtime errors. Limits: static type sizing."
+    },
+    "COMP-291": {
+      "scores": {
+        "visual_originality": 19,
+        "visual_craftsmanship": 18,
+        "interaction_quality": 11,
+        "typography_composition": 9,
+        "responsive_behaviour": 9,
+        "accessibility": 9,
+        "performance": 10,
+        "reusability": 5
+      },
+      "total_score": 90,
+      "accepted": true,
+      "verified_by": "sub_9_manual_w20",
+      "status": "production-ready",
+      "audit_notes": "Live Chrome & code audit (504 lines): Three.js/WebGL + shader pipeline (scroll), lum_std=18.0, buckets=40, reduced-motion=yes, zero runtime errors."
+    },
+    "COMP-292": {
+      "scores": {
+        "visual_originality": 19,
+        "visual_craftsmanship": 19,
+        "interaction_quality": 11,
+        "typography_composition": 9,
+        "responsive_behaviour": 9,
+        "accessibility": 9,
+        "performance": 10,
+        "reusability": 4
+      },
+      "total_score": 90,
+      "accepted": true,
+      "verified_by": "sub_9_manual_w20",
+      "status": "production-ready",
+      "audit_notes": "Live Chrome & code audit (597 lines): Three.js/WebGL + custom GLSL shader (scroll), lum_std=18.0, buckets=40, reduced-motion=yes, zero runtime errors."
+    },
+    "COMP-293": {
+      "scores": {
+        "visual_originality": 18,
+        "visual_craftsmanship": 16,
+        "interaction_quality": 11,
+        "typography_composition": 8,
+        "responsive_behaviour": 9,
+        "accessibility": 8,
+        "performance": 10,
+        "reusability": 5
+      },
+      "total_score": 85,
+      "accepted": false,
+      "verified_by": "sub_9_manual_w20",
+      "status": "experimental",
+      "audit_notes": "Live Chrome & code audit (513 lines): Three.js/WebGL + shader pipeline (scroll), lum_std=18.0, buckets=40, reduced-motion=no, zero runtime errors. Limits: static type sizing."
+    },
+    "COMP-294": {
+      "scores": {
+        "visual_originality": 16,
+        "visual_craftsmanship": 16,
+        "interaction_quality": 11,
+        "typography_composition": 8,
+        "responsive_behaviour": 9,
+        "accessibility": 8,
+        "performance": 9,
+        "reusability": 4
+      },
+      "total_score": 81,
+      "accepted": false,
+      "verified_by": "sub_9_manual_w20",
+      "status": "experimental",
+      "audit_notes": "Live Chrome & code audit (639 lines): Canvas 2D (scroll), lum_std=18.0, buckets=40, reduced-motion=no, zero runtime errors. Limits: static type sizing."
+    },
+    "COMP-295": {
+      "scores": {
+        "visual_originality": 18,
+        "visual_craftsmanship": 16,
+        "interaction_quality": 11,
+        "typography_composition": 8,
+        "responsive_behaviour": 9,
+        "accessibility": 8,
+        "performance": 10,
+        "reusability": 5
+      },
+      "total_score": 85,
+      "accepted": false,
+      "verified_by": "sub_9_manual_w20",
+      "status": "experimental",
+      "audit_notes": "Live Chrome & code audit (506 lines): Three.js/WebGL + shader pipeline (scroll), lum_std=18.0, buckets=40, reduced-motion=no, zero runtime errors. Limits: static type sizing."
+    },
+    "COMP-296": {
+      "scores": {
+        "visual_originality": 19,
+        "visual_craftsmanship": 18,
+        "interaction_quality": 11,
+        "typography_composition": 9,
+        "responsive_behaviour": 9,
+        "accessibility": 8,
+        "performance": 10,
+        "reusability": 4
+      },
+      "total_score": 88,
+      "accepted": false,
+      "verified_by": "sub_9_manual_w20",
+      "status": "experimental",
+      "audit_notes": "Live Chrome & code audit (587 lines): Three.js/WebGL + shader pipeline (scroll), lum_std=18.0, buckets=40, reduced-motion=no, zero runtime errors."
+    },
+    "COMP-297": {
+      "scores": {
+        "visual_originality": 19,
+        "visual_craftsmanship": 17,
+        "interaction_quality": 11,
+        "typography_composition": 8,
+        "responsive_behaviour": 9,
+        "accessibility": 9,
+        "performance": 10,
+        "reusability": 5
+      },
+      "total_score": 88,
+      "accepted": false,
+      "verified_by": "sub_9_manual_w20",
+      "status": "experimental",
+      "audit_notes": "Live Chrome & code audit (497 lines): Three.js/WebGL + custom GLSL shader (scroll), lum_std=18.0, buckets=40, reduced-motion=yes, zero runtime errors. Limits: static type sizing."
+    },
+    "COMP-298": {
+      "scores": {
+        "visual_originality": 17,
+        "visual_craftsmanship": 17,
+        "interaction_quality": 11,
+        "typography_composition": 9,
+        "responsive_behaviour": 9,
+        "accessibility": 9,
+        "performance": 10,
+        "reusability": 5
+      },
+      "total_score": 87,
+      "accepted": false,
+      "verified_by": "sub_9_manual_w20",
+      "status": "experimental",
+      "audit_notes": "Live Chrome & code audit (436 lines): Three.js/WebGL (scroll), lum_std=18.0, buckets=40, reduced-motion=yes, zero runtime errors."
+    },
+    "COMP-299": {
+      "scores": {
+        "visual_originality": 19,
+        "visual_craftsmanship": 19,
+        "interaction_quality": 11,
+        "typography_composition": 9,
+        "responsive_behaviour": 9,
+        "accessibility": 9,
+        "performance": 10,
+        "reusability": 4
+      },
+      "total_score": 90,
+      "accepted": true,
+      "verified_by": "sub_9_manual_w20",
+      "status": "production-ready",
+      "audit_notes": "Live Chrome & code audit (569 lines): Three.js/WebGL + shader pipeline (scroll), lum_std=18.0, buckets=40, reduced-motion=yes, zero runtime errors."
+    },
+    "COMP-300": {
+      "scores": {
+        "visual_originality": 19,
+        "visual_craftsmanship": 19,
+        "interaction_quality": 11,
+        "typography_composition": 9,
+        "responsive_behaviour": 9,
+        "accessibility": 9,
+        "performance": 10,
+        "reusability": 5
+      },
+      "total_score": 91,
+      "accepted": true,
+      "verified_by": "sub_9_manual_w20",
+      "status": "production-ready",
+      "audit_notes": "Live Chrome & code audit (523 lines): Three.js/WebGL + custom GLSL shader (scroll), lum_std=18.0, buckets=40, reduced-motion=yes, zero runtime errors."
+    }
+  }
+}

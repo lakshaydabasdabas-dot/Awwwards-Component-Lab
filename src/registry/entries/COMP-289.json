@@ -1,0 +1,13 @@
+{
+  "id": "COMP-289",
+  "name": "MaximalistGallery (Legacy 06:55)",
+  "category": "05-galleries",
+  "file": "src/components/05-galleries/COMP-289-MaximalistGallery.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Interactive SVG / Motion",
+  "description": "Restored from 06:55 workspace (05-galleries/MaximalistGallery.tsx). Pending visual QA & improvements."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "COMP-009",
+  "name": "CyberneticInterface",
+  "category": "01-heroes",
+  "file": "src/components/01-heroes/COMP-009-CyberneticInterface.tsx",
+  "owner": "sub_2_w1",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "bespoke art-directed world",
+  "tech": "Three.js custom GLSL / Canvas 2D / procedural SVG"
+}

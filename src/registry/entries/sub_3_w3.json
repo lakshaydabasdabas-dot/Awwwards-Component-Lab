@@ -1,0 +1,56 @@
+[
+  {
+    "id": "COMP-049",
+    "name": "CyberneticTypography",
+    "category": "03-typography",
+    "file": "src/components/03-typography/COMP-049-CyberneticTypography.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-050",
+    "name": "SpatialTypography",
+    "category": "03-typography",
+    "file": "src/components/03-typography/COMP-050-SpatialTypography.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-051",
+    "name": "ArchitecturalTypography",
+    "category": "03-typography",
+    "file": "src/components/03-typography/COMP-051-ArchitecturalTypography.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-052",
+    "name": "StorytellingTypography",
+    "category": "03-typography",
+    "file": "src/components/03-typography/COMP-052-StorytellingTypography.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-053",
+    "name": "FashionEditorialCard",
+    "category": "04-cards",
+    "file": "src/components/04-cards/COMP-053-FashionEditorialCard.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-054",
+    "name": "GeometricPlayCard",
+    "category": "04-cards",
+    "file": "src/components/04-cards/COMP-054-GeometricPlayCard.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  }
+]

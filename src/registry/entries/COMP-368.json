@@ -1,0 +1,13 @@
+{
+  "id": "COMP-368",
+  "name": "GodLevelArchitectural (Legacy 06:55)",
+  "category": "13-experimental",
+  "file": "src/components/13-experimental/COMP-368-GodLevelArchitectural.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (13-experimental/COMP-221-GodLevelArchitectural.tsx). Pending visual QA & improvements."
+}

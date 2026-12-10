@@ -1,0 +1,12 @@
+{
+  "id": "COMP-182",
+  "name": "NeoBrutalistFooter",
+  "category": "12-footers",
+  "file": "src/components/12-footers/COMP-182-NeoBrutalistFooter.tsx",
+  "owner": "sub_2_w1",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "bespoke art-directed world",
+  "tech": "Three.js custom GLSL / Canvas 2D / procedural SVG"
+}

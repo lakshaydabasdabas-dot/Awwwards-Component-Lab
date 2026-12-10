@@ -1,0 +1,13 @@
+{
+  "id": "COMP-345",
+  "name": "HighFashionEditorial-God (Legacy 06:55)",
+  "category": "10-editorial",
+  "file": "src/components/10-editorial/COMP-345-HighFashionEditorial-God.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Interactive SVG / Motion",
+  "description": "Restored from 06:55 workspace (10-editorial/COMP153-HighFashionEditorial-God.tsx). Pending visual QA & improvements."
+}

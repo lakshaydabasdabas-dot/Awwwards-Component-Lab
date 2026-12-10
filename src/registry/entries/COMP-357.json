@@ -1,0 +1,13 @@
+{
+  "id": "COMP-357",
+  "name": "GenerativeProceduralFooter (Legacy 06:55)",
+  "category": "12-footers",
+  "file": "src/components/12-footers/COMP-357-GenerativeProceduralFooter.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (12-footers/GenerativeProceduralFooter.tsx). Pending visual QA & improvements."
+}

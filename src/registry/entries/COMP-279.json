@@ -1,0 +1,13 @@
+{
+  "id": "COMP-279",
+  "name": "Spatial3DCard (Legacy 06:55)",
+  "category": "04-cards",
+  "file": "src/components/04-cards/COMP-279-Spatial3DCard.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (04-cards/Spatial3DCard.tsx). Pending visual QA & improvements."
+}

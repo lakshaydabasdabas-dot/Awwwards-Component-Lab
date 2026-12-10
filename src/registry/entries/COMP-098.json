@@ -1,0 +1,12 @@
+{
+  "id": "COMP-098",
+  "name": "ContrastType",
+  "category": "06-scroll",
+  "file": "src/components/06-scroll/COMP-098-ContrastType.tsx",
+  "owner": "sub_2_w1",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "bespoke art-directed world",
+  "tech": "Three.js custom GLSL / Canvas 2D / procedural SVG"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "COMP-083",
+  "name": "ExperimentalEditorial",
+  "category": "05-galleries",
+  "file": "src/components/05-galleries/COMP-083-ExperimentalEditorial.tsx",
+  "owner": "sub_2_w1",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "bespoke art-directed world",
+  "tech": "Three.js custom GLSL / Canvas 2D / procedural SVG"
+}

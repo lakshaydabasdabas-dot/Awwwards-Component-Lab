@@ -1,0 +1,12 @@
+{
+  "id": "COMP-150",
+  "name": "Spatial3DInterface",
+  "category": "10-editorial",
+  "file": "src/components/10-editorial/COMP-150-Spatial3DInterface.tsx",
+  "owner": "sub_2_w1",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "bespoke art-directed world",
+  "tech": "Three.js custom GLSL / Canvas 2D / procedural SVG"
+}

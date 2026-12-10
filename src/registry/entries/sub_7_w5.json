@@ -1,0 +1,68 @@
+[
+  {
+    "id": "COMP-205",
+    "name": "Cinematic Dark",
+    "category": "14-spatial-3d",
+    "visual_style": "Cinematic dark interfaces",
+    "interaction_type": "Spatial",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0,
+    "source_path": "src/components/14-spatial-3d/COMP-205-CinematicDark.tsx"
+  },
+  {
+    "id": "COMP-206",
+    "name": "Organic Fluid",
+    "category": "14-spatial-3d",
+    "visual_style": "Organic and fluid layouts",
+    "interaction_type": "Fluid",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0,
+    "source_path": "src/components/14-spatial-3d/COMP-206-OrganicFluid.tsx"
+  },
+  {
+    "id": "COMP-207",
+    "name": "Maximalist",
+    "category": "14-spatial-3d",
+    "visual_style": "Maximalist visual systems",
+    "interaction_type": "Maximalist",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0,
+    "source_path": "src/components/14-spatial-3d/COMP-207-Maximalist.tsx"
+  },
+  {
+    "id": "COMP-208",
+    "name": "Retro Futurism",
+    "category": "14-spatial-3d",
+    "visual_style": "Retro-futurism",
+    "interaction_type": "Retro",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0,
+    "source_path": "src/components/14-spatial-3d/COMP-208-RetroFuturism.tsx"
+  },
+  {
+    "id": "COMP-209",
+    "name": "Cybernetic",
+    "category": "14-spatial-3d",
+    "visual_style": "Cybernetic interfaces",
+    "interaction_type": "Cybernetic",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0,
+    "source_path": "src/components/14-spatial-3d/COMP-209-Cybernetic.tsx"
+  },
+  {
+    "id": "COMP-210",
+    "name": "Spatial 3D",
+    "category": "14-spatial-3d",
+    "visual_style": "Spatial and 3D interfaces",
+    "interaction_type": "Spatial",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0,
+    "source_path": "src/components/14-spatial-3d/COMP-210-Spatial.tsx"
+  }
+]

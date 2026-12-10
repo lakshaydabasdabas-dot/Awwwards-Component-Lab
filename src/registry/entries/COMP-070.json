@@ -1,0 +1,12 @@
+{
+  "id": "COMP-070",
+  "name": "SpatialCard",
+  "category": "04-cards",
+  "file": "src/components/04-cards/COMP-070-SpatialCard.tsx",
+  "owner": "sub_2_w1",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "bespoke art-directed world",
+  "tech": "Three.js custom GLSL / Canvas 2D / procedural SVG"
+}

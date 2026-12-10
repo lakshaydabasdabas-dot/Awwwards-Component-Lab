@@ -1,0 +1,13 @@
+{
+  "id": "COMP-237",
+  "name": "FashionEditorialNav (Legacy 06:55)",
+  "category": "02-navigation",
+  "file": "src/components/02-navigation/COMP-237-FashionEditorialNav.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Interactive SVG / Motion",
+  "description": "Restored from 06:55 workspace (02-navigation/COMP-214-FashionEditorialNav.tsx). Pending visual QA & improvements."
+}

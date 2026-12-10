@@ -1,0 +1,13 @@
+{
+  "id": "COMP-262",
+  "name": "RetroFuturismTypography (Legacy 06:55)",
+  "category": "03-typography",
+  "file": "src/components/03-typography/COMP-262-RetroFuturismTypography.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Interactive SVG / Motion",
+  "description": "Restored from 06:55 workspace (03-typography/RetroFuturismTypography.tsx). Pending visual QA & improvements."
+}

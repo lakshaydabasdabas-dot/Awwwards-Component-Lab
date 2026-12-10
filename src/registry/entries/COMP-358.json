@@ -1,0 +1,13 @@
+{
+  "id": "COMP-358",
+  "name": "GlassMetallicLiquidFooter (Legacy 06:55)",
+  "category": "12-footers",
+  "file": "src/components/12-footers/COMP-358-GlassMetallicLiquidFooter.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Interactive SVG / Motion",
+  "description": "Restored from 06:55 workspace (12-footers/GlassMetallicLiquidFooter.tsx). Pending visual QA & improvements."
+}

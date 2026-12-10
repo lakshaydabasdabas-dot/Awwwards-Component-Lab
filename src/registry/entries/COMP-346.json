@@ -1,0 +1,13 @@
+{
+  "id": "COMP-346",
+  "name": "HighFashionEditorial (Legacy 06:55)",
+  "category": "10-editorial",
+  "file": "src/components/10-editorial/COMP-346-HighFashionEditorial.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Interactive SVG / Motion",
+  "description": "Restored from 06:55 workspace (10-editorial/COMP153HighFashionEditorial.tsx). Pending visual QA & improvements."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "COMP-243",
+  "name": "ParticleNavShell (Legacy 06:55)",
+  "category": "02-navigation",
+  "file": "src/components/02-navigation/COMP-243-ParticleNavShell.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (02-navigation/ParticleNavShell.tsx). Pending visual QA & improvements."
+}

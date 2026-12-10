@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.ai-studio-runs/
+.studio-state/
+*.log
+.DS_Store
+.env
+.env*.local
+!.env.example
+.netlify/
+chrome_wgl_test*/
+.test-vite.mjs
+.typecheck_out.txt

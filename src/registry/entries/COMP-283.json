@@ -1,0 +1,13 @@
+{
+  "id": "COMP-283",
+  "name": "GenerativeProcedural (Legacy 06:55)",
+  "category": "05-galleries",
+  "file": "src/components/05-galleries/COMP-283-GenerativeProcedural.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (05-galleries/COMP-075-GenerativeProcedural.tsx). Pending visual QA & improvements."
+}

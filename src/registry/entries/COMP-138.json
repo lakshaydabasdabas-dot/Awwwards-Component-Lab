@@ -1,0 +1,12 @@
+{
+  "id": "COMP-138",
+  "name": "HighContrastTypography",
+  "category": "09-ecommerce",
+  "file": "src/components/09-ecommerce/COMP-138-HighContrastTypography.tsx",
+  "owner": "sub_2_w1",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "bespoke art-directed world",
+  "tech": "Three.js custom GLSL / Canvas 2D / procedural SVG"
+}

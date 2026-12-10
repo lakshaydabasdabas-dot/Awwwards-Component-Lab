@@ -1,0 +1,13 @@
+{
+  "id": "COMP-223",
+  "name": "GlassMetallicLiquidHero (Legacy 06:55)",
+  "category": "01-heroes",
+  "file": "src/components/01-heroes/COMP-223-GlassMetallicLiquidHero.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Canvas 2D Physics",
+  "description": "Restored from 06:55 workspace (01-heroes/COMP-020-GlassMetallicLiquidHero.tsx). Pending visual QA & improvements."
+}

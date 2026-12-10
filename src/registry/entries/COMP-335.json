@@ -1,0 +1,13 @@
+{
+  "id": "COMP-335",
+  "name": "RetroFuturism-God (Legacy 06:55)",
+  "category": "09-ecommerce",
+  "file": "src/components/09-ecommerce/COMP-335-RetroFuturism-God.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Interactive SVG / Motion",
+  "description": "Restored from 06:55 workspace (09-ecommerce/COMP-148-RetroFuturism-God.tsx). Pending visual QA & improvements."
+}

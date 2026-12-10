@@ -1,0 +1,13 @@
+{
+  "id": "COMP-233",
+  "name": "CyberneticNavigation-God (Legacy 06:55)",
+  "category": "02-navigation",
+  "file": "src/components/02-navigation/COMP-233-CyberneticNavigation-God.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Interactive SVG / Motion",
+  "description": "Restored from 06:55 workspace (02-navigation/COMP-029-CyberneticNavigation-God.tsx). Pending visual QA & improvements."
+}

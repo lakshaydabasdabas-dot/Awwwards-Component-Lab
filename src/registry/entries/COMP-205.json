@@ -1,0 +1,12 @@
+{
+  "id": "COMP-205",
+  "name": "CinematicDark",
+  "category": "14-spatial-3d",
+  "file": "src/components/14-spatial-3d/COMP-205-CinematicDark.tsx",
+  "owner": "sub_2_w1",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "bespoke art-directed world",
+  "tech": "Three.js custom GLSL / Canvas 2D / procedural SVG"
+}

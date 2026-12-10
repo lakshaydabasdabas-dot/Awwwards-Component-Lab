@@ -1,0 +1,56 @@
+[
+  {
+    "component_id": "COMP-163",
+    "name": "ExperimentalEditorial",
+    "category": "10-editorial",
+    "file": "src/components/10-editorial/COMP-163-ExperimentalEditorial.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "component_id": "COMP-164",
+    "name": "MinimalistLuxury",
+    "category": "10-editorial",
+    "file": "src/components/10-editorial/COMP-164-MinimalistLuxury.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "component_id": "COMP-165",
+    "name": "CinematicDarkInterface",
+    "category": "11-forms",
+    "file": "src/components/11-forms/COMP-165-CinematicDarkInterface.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "component_id": "COMP-166",
+    "name": "OrganicFluidLayout",
+    "category": "11-forms",
+    "file": "src/components/11-forms/COMP-166-OrganicFluidLayout.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "component_id": "COMP-167",
+    "name": "MaximalistVisualSystem",
+    "category": "11-forms",
+    "file": "src/components/11-forms/COMP-167-MaximalistVisualSystem.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "component_id": "COMP-168",
+    "name": "RetroFuturism",
+    "category": "11-forms",
+    "file": "src/components/11-forms/COMP-168-RetroFuturism.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  }
+]

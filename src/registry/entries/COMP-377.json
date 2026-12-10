@@ -1,0 +1,13 @@
+{
+  "id": "COMP-377",
+  "name": "SwissInternationalTypography (Legacy 06:55)",
+  "category": "14-spatial-3d",
+  "file": "src/components/14-spatial-3d/COMP-377-SwissInternationalTypography.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Interactive SVG / Motion",
+  "description": "Restored from 06:55 workspace (14-spatial-3d/Comp201SwissInternationalTypography.tsx). Pending visual QA & improvements."
+}

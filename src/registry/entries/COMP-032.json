@@ -1,0 +1,12 @@
+{
+  "id": "COMP-032",
+  "name": "InteractiveStorytellingNav",
+  "category": "02-navigation",
+  "file": "src/components/02-navigation/COMP-032-InteractiveStorytellingNav.tsx",
+  "owner": "sub_2_w1",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "bespoke art-directed world",
+  "tech": "Three.js custom GLSL / Canvas 2D / procedural SVG"
+}

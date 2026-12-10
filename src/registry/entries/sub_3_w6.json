@@ -1,0 +1,56 @@
+[
+  {
+    "id": "COMP-067",
+    "name": "COMP-067-MaximalistCard",
+    "category": "04-cards",
+    "file": "src/components/04-cards/COMP-067-MaximalistCard.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-068",
+    "name": "COMP-068-RetroFuturistCard",
+    "category": "04-cards",
+    "file": "src/components/04-cards/COMP-068-RetroFuturistCard.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-069",
+    "name": "COMP-069-CyberneticCard",
+    "category": "04-cards",
+    "file": "src/components/04-cards/COMP-069-CyberneticCard.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-070",
+    "name": "COMP-070-SpatialCard",
+    "category": "04-cards",
+    "file": "src/components/04-cards/COMP-070-SpatialCard.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-071",
+    "name": "COMP-071-ArchitecturalCard",
+    "category": "04-cards",
+    "file": "src/components/04-cards/COMP-071-ArchitecturalCard.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  },
+  {
+    "id": "COMP-072",
+    "name": "COMP-072-StoryCard",
+    "category": "04-cards",
+    "file": "src/components/04-cards/COMP-072-StoryCard.tsx",
+    "accepted": false,
+    "total_score": 0,
+    "status": "experimental"
+  }
+]

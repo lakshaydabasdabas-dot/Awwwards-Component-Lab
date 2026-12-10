@@ -1,0 +1,13 @@
+{
+  "id": "COMP-338",
+  "name": "GenerativeProductField (Legacy 06:55)",
+  "category": "09-ecommerce",
+  "file": "src/components/09-ecommerce/COMP-338-GenerativeProductField.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Canvas 2D Physics",
+  "description": "Restored from 06:55 workspace (09-ecommerce/GenerativeProductField.tsx). Pending visual QA & improvements."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "COMP-202",
+  "name": "NeoBrutalism",
+  "category": "14-spatial-3d",
+  "file": "src/components/14-spatial-3d/COMP-202-NeoBrutalism.tsx",
+  "owner": "sub_2_w1",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "bespoke art-directed world",
+  "tech": "Three.js custom GLSL / Canvas 2D / procedural SVG"
+}

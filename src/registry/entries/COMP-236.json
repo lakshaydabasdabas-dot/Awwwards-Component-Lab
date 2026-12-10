@@ -1,0 +1,13 @@
+{
+  "id": "COMP-236",
+  "name": "StorytellingInkNav (Legacy 06:55)",
+  "category": "02-navigation",
+  "file": "src/components/02-navigation/COMP-236-StorytellingInkNav.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Canvas 2D Physics",
+  "description": "Restored from 06:55 workspace (02-navigation/COMP-213-StorytellingInkNav.tsx). Pending visual QA & improvements."
+}

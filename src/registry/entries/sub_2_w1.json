@@ -1,0 +1,74 @@
+[
+  {
+    "id": "COMP-001",
+    "name": "SwissInternationalTypographyHero",
+    "category": "01-heroes",
+    "file": "src/components/01-heroes/COMP-001-SwissInternationalTypographyHero.tsx",
+    "owner": "sub_2_w1",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0,
+    "palette": "Swiss Ivory #F5F3EE / Ink #111111 / Vermilion #FF3B00",
+    "tech": "Three.js orthographic displacement grid (custom GLSL), clamp typography"
+  },
+  {
+    "id": "COMP-002",
+    "name": "NeoBrutalismHero",
+    "category": "01-heroes",
+    "file": "src/components/01-heroes/COMP-002-NeoBrutalismHero.tsx",
+    "owner": "sub_2_w1",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0,
+    "palette": "Mineral Stone #EAE8E3 / Ink #141413 / Copper #C85A32",
+    "tech": "Three.js quantized-grid particle field (GLSL), brutalist frame"
+  },
+  {
+    "id": "COMP-003",
+    "name": "ExperimentalEditorialHero",
+    "category": "01-heroes",
+    "file": "src/components/01-heroes/COMP-003-ExperimentalEditorialHero.tsx",
+    "owner": "sub_2_w1",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0,
+    "palette": "Editorial Bone #F6F1E7 / Ink #1A1715 / Burgundy #8B2635",
+    "tech": "SVG feTurbulence + feDisplacementMap, clip-path mask, Canvas 2D particle mesh"
+  },
+  {
+    "id": "COMP-004",
+    "name": "MinimalistLuxuryHero",
+    "category": "01-heroes",
+    "file": "src/components/01-heroes/COMP-004-MinimalistLuxuryHero.tsx",
+    "owner": "sub_2_w1",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0,
+    "palette": "Warm Cream #FFFDF7 / Ink #141414 / Champagne #C5A059",
+    "tech": "Three.js iridescent-fresnel sphere (GLSL), magnetic spring"
+  },
+  {
+    "id": "COMP-005",
+    "name": "CinematicDarkInterfaceHero",
+    "category": "01-heroes",
+    "file": "src/components/01-heroes/COMP-005-CinematicDarkInterfaceHero.tsx",
+    "owner": "sub_2_w1",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0,
+    "palette": "Obsidian Indigo #06070A / Paper #F4F4F0 / Mercury #6366F1",
+    "tech": "Three.js volumetric grain + dual-interference displacement (GLSL)"
+  },
+  {
+    "id": "COMP-006",
+    "name": "OrganicFluidLayoutHero",
+    "category": "01-heroes",
+    "file": "src/components/01-heroes/COMP-006-OrganicFluidLayoutHero.tsx",
+    "owner": "sub_2_w1",
+    "status": "experimental",
+    "accepted": false,
+    "total_score": 0,
+    "palette": "Botanical Deep Green #0B1712 / Mist #E8EFEA / Sage #8FD694",
+    "tech": "Canvas 2D verlet-integration soft-body mesh, SVG feTurbulence liquid distortion"
+  }
+]

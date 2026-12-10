@@ -1,0 +1,13 @@
+{
+  "id": "COMP-351",
+  "name": "CinematicDarkForm (Legacy 06:55)",
+  "category": "11-forms",
+  "file": "src/components/11-forms/COMP-351-CinematicDarkForm.tsx",
+  "owner": "legacy-0655",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "Legacy Archive World",
+  "tech": "Three.js WebGL / Custom GLSL",
+  "description": "Restored from 06:55 workspace (11-forms/COMP-165-CinematicDarkForm.tsx). Pending visual QA & improvements."
+}

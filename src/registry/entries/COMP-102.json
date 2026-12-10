@@ -1,0 +1,12 @@
+{
+  "id": "COMP-102",
+  "name": "NeonBrutalistDeck",
+  "category": "06-scroll",
+  "file": "src/components/06-scroll/COMP-102-NeonBrutalistDeck.tsx",
+  "owner": "sub_2_w1",
+  "status": "experimental",
+  "accepted": false,
+  "total_score": 0,
+  "palette": "bespoke art-directed world",
+  "tech": "Three.js custom GLSL / Canvas 2D / procedural SVG"
+}
